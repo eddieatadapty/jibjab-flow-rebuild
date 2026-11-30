@@ -1,0 +1,76 @@
+{
+  "flows": [
+    {
+      "channel": "Meta",
+      "headline": "Heyyy, Macareindeeer! Your face goes here.",
+      "paywall_opens_on": "Yearly, over their own Macareindeer card: “Your Macareindeer is ready to send”",
+      "note": "asks only “Who’s dancing in your Macareindeer?” and casts the new face straight into that card; the ad links to jibjab.com today, so this is the app flow it could open"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "jibjab",
+      "headline": "Welcome to JibJab. Pick a card, add your face, watch it in seconds.",
+      "paywall_opens_on": "Yearly, under 4.8 from 263K ratings and a member’s review: “Make Mom laugh all year”",
+      "note": "opens straight into the Ecards tab and asks “Who’s it for?”"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "funny ecards",
+      "headline": "Funny Ecards for all Occasions!",
+      "paywall_opens_on": "Yearly, under the months ahead: “Every occasion this year, one price”",
+      "note": "asks “What’s the occasion?”; the paywall lists December to May, Christmas to Mother’s Day"
+    }
+  ],
+  "prices": {
+    "yearly": "$35.99",
+    "monthly": "$6.99",
+    "trial": "none",
+    "source": "Their paywall (“Annual: Subscribe for $35.99 per year”, “Monthly: Subscribe for $6.99 per month”) and the US App Store listing, In-App Purchases"
+  },
+  "today": {
+    "text": "every install sees four intro cards, a selfie, name, birthday and anniversary forms and “Save Your Faces By Registering”, then meets the same “Join JibJab · Unlimited Access to 600+ Funny Ecards and Videos!” paywall when saving a Member Exclusive card",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "Who’s dancing in your Macareindeer?",
+    "Who’s it for?",
+    "What’s the occasion?"
+  ],
+  "paywall": {
+    "headline": "Your Macareindeer is ready to send",
+    "uses_answers": true
+  },
+  "rebuild": "each ad and search opens its own first launch: one question, the new face straight into that ad’s card, a paywall that names the card they made with the year as $3.00 a month, and the forms and account after the first send",
+  "ideas": [
+    {
+      "n": 1,
+      "title": "Their face in the ad’s card, first",
+      "screen": "First win",
+      "outcome": "CR +10–15%"
+    },
+    {
+      "n": 2,
+      "title": "One question instead of four forms and an account",
+      "screen": "One question",
+      "outcome": "CR +5–10% · ARPU +10–17%"
+    },
+    {
+      "n": 3,
+      "title": "Name the card they made on the paywall",
+      "screen": "Paywall",
+      "outcome": "CR +10–15%"
+    },
+    {
+      "n": 4,
+      "title": "Make $35.99 a year read as $3.00 a month",
+      "screen": "Paywall",
+      "outcome": "CR +5–15% · ARPU +10–15%"
+    },
+    {
+      "n": 5,
+      "title": "Catch the people who close it",
+      "screen": "If they close",
+      "outcome": "CR +5–10%"
+    }
+  ]
+}
